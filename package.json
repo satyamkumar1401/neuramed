@@ -1,0 +1,11 @@
+{
+  "name": "neuramed",
+  "version": "1.0.0",
+  "description": "Neuramed - Smart Medicine Management & Donation Ecosystem",
+  "scripts": {
+    "dev:client": "npm --prefix client run dev",
+    "dev:server": "npm --prefix server run dev",
+    "build": "npm --prefix client run build",
+    "start:server": "npm --prefix server start"
+  }
+}
